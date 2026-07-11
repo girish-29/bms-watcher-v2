@@ -1,0 +1,15 @@
+{
+  "movies": [
+    {
+      "name": "Spider-Man: Brand New Day",
+      "url": "",
+      "theatres": [
+        "ALLU Cinemas",
+        "AMB Cinemas",
+        "Prasads Multiplex",
+        "AAA Cinemas",
+        "PVR"
+      ]
+    }
+  ]
+}
