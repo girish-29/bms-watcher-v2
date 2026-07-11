@@ -1,21 +1,26 @@
+from bms import fetch
+from telegram import send
 import json
 
 
 def load_config():
-    with open("config.json", "r", encoding="utf-8") as f:
-        return json.load(f)
+    with open("config.json", "r", encoding="utf-8") as file:
+        return json.load(file)
 
 
 def main():
     config = load_config()
 
-    print("Movies to monitor:\n")
+    print("Configuration loaded.\n")
 
     for movie in config["movies"]:
         print(movie["name"])
 
-        for theatre in movie["theatres"]:
-            print(" -", theatre)
+    print()
+
+    fetch(None)
+
+    send("test")
 
 
 if __name__ == "__main__":
